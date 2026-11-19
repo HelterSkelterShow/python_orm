@@ -1,4 +1,3 @@
-# app/services/student_service.py
 from sqlalchemy.exc import IntegrityError
 
 from app.models.student import Student

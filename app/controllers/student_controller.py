@@ -1,4 +1,3 @@
-# app/controllers/student_controller.py
 from fastapi import APIRouter, Depends, Query, status
 
 from app.dependencies import get_student_service

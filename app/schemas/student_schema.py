@@ -1,8 +1,4 @@
-# app/schemas/student_schema.py
 from pydantic import BaseModel, ConfigDict, EmailStr, Field
-
-
-# ---------- Grade (только для вложенного вывода) ----------
 
 class GradeResponse(BaseModel):
     """Оценка в ответе API (вложена в StudentWithGradesResponse).
@@ -18,8 +14,6 @@ class GradeResponse(BaseModel):
 
     model_config = ConfigDict(from_attributes=True)
 
-
-# ---------- Student ----------
 
 class StudentBase(BaseModel):
     """Поля студента, общие для входа и выхода.
